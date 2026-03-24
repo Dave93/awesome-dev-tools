@@ -143,6 +143,7 @@ We encourage contributions from the community, so if you have a favorite develop
 - [ByteTools QR Generator](https://bytetools.io/qr-generator/) - Generate QR codes including WiFi QR codes. Works offline.
 - [ByteTools Regex Test](https://bytetools.io/regex-tester/) - Free regex test tool with real-time matching and examples.
 - [ByteTools URL Encoder](https://bytetools.io/url-encoder/) - Encode and decode URLs safely for query parameters and API endpoints.
+- [DevTools](https://devtools.davrapps.dev) - 14 free browser-based developer tools: JSON formatter, Base64 encoder/decoder, JWT decoder, hash generator, UUID generator, regex tester, text diff, color converter, and more. All tools run 100% client-side.
 
 ##### Client-side
 
